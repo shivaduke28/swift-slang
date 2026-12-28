@@ -19,8 +19,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SlangBinary",
-            url: "https://github.com/shivaduke28/swift-slang/releases/download/slang-binary/v2026.22/SlangBinary.xcframework.zip",
-            checksum: "1ac1f4482bc2a29837045695c584f24ed82d5a9ae15b3c36711220426dc8fa89"
+            url: "https://github.com/shivaduke28/swift-slang/releases/download/slang-binary/v2026.24.2/SlangBinary.xcframework.zip",
+            checksum: "00fc40c1c6f20ddfdf8f444f476864a4c1d572f341a2810d541fe1d4028dac4a"
         ),
 
         .target(
