@@ -12,8 +12,6 @@
 
 #include "slang-com-helper.h"
 
-#include <cstddef>
-
 namespace Slang
 {
 
@@ -67,7 +65,8 @@ public:
         : m_ptr(nullptr)
     {
     }
-    SLANG_FORCE_INLINE ComPtr(std::nullptr_t)
+    // decltype(nullptr) replaces std::nullptr_t to avoid a dependency on <cstddef>.
+    SLANG_FORCE_INLINE ComPtr(decltype(nullptr))
         : m_ptr(nullptr)
     {
     }
